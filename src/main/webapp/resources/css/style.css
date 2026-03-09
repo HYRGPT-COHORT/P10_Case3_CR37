@@ -1,0 +1,83 @@
+@charset "UTF-8";
+
+/* Global Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* Body */
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+    min-height:100vh;
+}
+
+
+/* Navbar */
+
+.navbar-brand{
+    font-weight:600;
+    letter-spacing:0.5px;
+}
+
+.navbar .btn{
+    width:auto !important;
+}
+
+
+/* Page container */
+
+.container{
+    max-width:1100px;
+}
+
+
+/* Cards */
+
+.card{
+    border-radius:10px;
+}
+
+
+/* Tables */
+
+.table{
+    background:white;
+}
+
+.table th{
+    vertical-align:middle;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+
+/* Buttons */
+
+.btn{
+    border-radius:6px;
+}
+
+
+/* Footer */
+
+footer{
+    font-size:14px;
+}
+
+
+/* Flight search hero */
+
+.hero-box{
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}

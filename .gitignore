@@ -1,0 +1,29 @@
+# Maven
+target/
+ 
+# Eclipse
+.project
+.classpath
+.settings/
+ 
+# STS
+.springBeans
+.springBeansBeans
+ 
+# Logs
+*.log
+ 
+# OS Files
+.DS_Store
+Thumbs.db
+ 
+# IDE misc
+bin/
+.metadata/
+ 
+# Server
+Servers/
+ 
+
+.mvn/
+doc
